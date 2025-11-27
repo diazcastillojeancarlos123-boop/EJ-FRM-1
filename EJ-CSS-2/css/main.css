@@ -1,0 +1,155 @@
+* {
+    box-sizing: border-box0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+}
+
+body {
+    margin: 0px;
+    background: #f7f7f7;
+}
+
+header {
+    background: #ffffff;
+    border-bottom: 1px solid #ddd;
+}
+
+.marca {
+    margin: 0px;
+    font-size: 24px;
+}
+
+.menu a {
+    text-decoration: none;
+    margin-right: 12px;
+    color: #555;
+}
+
+.menu a:hover {
+    color: #000;
+
+}
+
+.main {
+    background: #e8f0e6;
+    border-bottom: 1px solid #cfe0cc;
+    padding: 24px 16px;
+    text-align: center;
+}
+
+.main h2,
+.lead {
+    margin: 0 0 12px;
+    text-align: center;
+}
+
+.lead::first-letter {
+    color: #0b7a2a;
+    font-size: 20px;
+}
+
+.boton {
+    display: inline-block;
+    background: #0b7a2a;
+    color: #ffffff;
+    padding: 8px 14px;
+    border: 1px solid #096524;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.boton:hover {
+    background: #096524;
+}
+
+a[data-cta]::before {
+    content: "»";
+    /*código ascci es alt + 175*/
+}
+
+#catalogo {
+    margin: 20px 16px 10px;
+}
+
+
+.card {
+    display: inline-block;
+    width: 300px;
+    vertical-align: top;
+    background: #fff;
+    border: 1px solid #3b0101;
+    border-radius: 6px;
+    margin: 10px 8px;
+    padding: 12px;
+}
+
+.card>img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border: 1px solid #ccc;
+}
+
+.card em {
+    color: #0b7a2a;
+}
+
+h3+p {background: #f0f7ff;
+    border: 1px solid #cfe3ff;
+    padding: 6px;
+}
+
+a .comprar {
+    display: inline-block;
+    margin-top: 6px;
+}
+
+a[title] {
+    border-bottom: 2px dotted #999;
+}
+
+.nosotros {
+    background: #ffffff;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+    padding: 16px;
+}
+
+.lista-simple {
+    list-style: none;
+    padding: 0;
+    margin: 10px;
+}
+
+.lista-simple li {
+    margin: 6px 0;
+    padding-left: 16px;
+    position: relative;
+}
+
+.lista-simple li::before {
+    content: "»";
+    color: #0b7a2a;
+    position: absolute;
+    left: 0;
+}
+
+.contacto{
+    padding: 16px;
+
+}
+
+a[href^="mailto"] {
+    color:#0b7a2a
+}
+
+footer {
+    text-align: center;
+    padding: 14px;
+    border-top: 1px solid #ddd;
+    background: #fff;
+}
+
+footer a [title]:hover{
+    color:#000
+}
